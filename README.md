@@ -1,7 +1,10 @@
 # PROJECT---TikZGen-AI
-LaTeX Diagram Generator 
 
-Production-Grade LaTeX Diagram Generator for Academic ResearchTikZGen AI is an intelligent, agentic development system engineered to automate the generation of publication-ready vector graphics for scientific documents. This platform translates advanced natural language specifications directly into flawless, syntactically perfect LaTeX TikZ code.By running on IBM Cloud Pak for Data and leveraging high-capacity LLM infrastructures, TikZGen AI bridges the gap between conversational research conceptualization and complex geometric canvas programming, completely eliminating manual syntax debugging and compile errors for researchers.
+Production-Grade LaTeX Diagram Generator for Academic Research.
+
+
+
+TikZGen AI is an intelligent, agentic development system engineered to automate the generation of publication-ready vector graphics for scientific documents. This platform translates advanced natural language specifications directly into flawless, syntactically perfect LaTeX TikZ code.By running on IBM Cloud Pak for Data and leveraging high-capacity LLM infrastructures, TikZGen AI bridges the gap between conversational research conceptualization and complex geometric canvas programming, completely eliminating manual syntax debugging and compile errors for researchers.
 
 
 
@@ -56,17 +59,17 @@ Production-Grade LaTeX Diagram Generator for Academic ResearchTikZGen AI is an i
    
 5. Application Execution
    Boot the local server gateway:python app.py
+   
 
    
 
-Open your browser framework and paste the following link -
 
- 🚀 Deployment link - https://tikzgenai.onrender.com/ 
-
+Deployment link - https://tikzgenai.onrender.com/ 
 
 
 
-🎯 Repository File Index
+
+🎯Repository File Index
 
 #app.py: Core Flask Server & watsonx.ai 
 
